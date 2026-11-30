@@ -1,0 +1,28 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Gradle test",
+			"type": "shell",
+			"command": ".\\gradlew.bat",
+			"args": [
+				"test"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Spring Boot local",
+			"type": "shell",
+			"command": ".\\gradlew.bat",
+			"args": [
+				"bootRun",
+				"--args=--spring.profiles.active=local"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
